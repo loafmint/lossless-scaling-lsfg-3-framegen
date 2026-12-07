@@ -1,0 +1,7 @@
+{
+  "package": "lossless-scaling-lsfg-3-framegen",
+  "target": "Lossless Scaling LSFG 3.0 x3/x4 Frame Generation Utility",
+  "version": "v2.7.0",
+  "arch": "x86_64",
+  "salt": "22613e"
+}
